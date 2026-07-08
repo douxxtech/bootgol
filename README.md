@@ -4,6 +4,9 @@ A bootable x86 image that boots straight into [Conway's Game of Life](https://en
 
 Full write-up of how this was built (bootloader, protected mode switch, C kernel, VGA text rendering, PRNG, etc.) is here: **[Vac Week #1: Booting to Life](https://aka.dbo.one/bootgol)**
 
+> [!NOTE]
+> This repository likely won't receive any future updates. It was created to make the project's code publicly available, but not to be actively maintained or to accept external contributions. If you wish to modify the code, fix bugs, or continue development, please create a fork of it.
+
 ## Building
 
 ```bash

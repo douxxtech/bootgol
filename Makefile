@@ -60,6 +60,10 @@ flash: all
 		echo "Error: 'make flash' needs root privileges. Run with sudo."; \
 		exit 1; \
 	fi
+	@if [ "$(DRIVE)" = "/dev/sdX" ]; then \
+		echo "Error: no DRIVE specified. Run with DRIVE=/dev/sdX (e.g. sudo make flash DRIVE=/dev/sdb)."; \
+		exit 1; \
+	fi
 	@echo " Flashing to $(DRIVE)..."
 	dd if=$(BIN_DIR)/image.bin of=$(DRIVE) bs=512 status=progress
 	sync

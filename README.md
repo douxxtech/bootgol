@@ -1,4 +1,7 @@
-# bootgol
+<div align="center">
+<img src="https://images.dbo.one/38d1e3cd" width="500" />
+<h2>bootgol</h2>
+</div>
 
 A bootable x86 image that boots straight into [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life): no OS, no libc, just a bootloader handing off to a small freestanding C kernel that runs the simulation in VGA mode 13h.
 
